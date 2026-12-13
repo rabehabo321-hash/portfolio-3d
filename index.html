@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ربيع محمود — Rabea Mahmoud</title>
+<meta name="description" content="ربيع محمود — مطوّر واجهات تحت التدريب، بتعلم تحليل البيانات والإنجليزي، وبابني مواقع صغيرة على الطريق. Rabea Mahmoud, front-end developer in progress in Tanta, Egypt.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="./styles.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<a class="skip" href="#main" data-en="Skip to content" data-ar="تخطَّ إلى المحتوى">تخطَّ إلى المحتوى</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="Rabea Mahmoud">
+      <span class="mark" aria-hidden="true">RM</span>
+      <span class="brand-name" data-en="RABEA MAHMOUD" data-ar="ربيع محمود">ربيع محمود</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about" data-en="About" data-ar="عني">عني</a>
+      <a href="#learning" data-en="Learning" data-ar="بتعلم إيه">بتعلم إيه</a>
+      <a href="#projects" data-en="Projects" data-ar="أعمالي">أعمالي</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل">تواصل</a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language">
+      <span class="lang-on" data-en="AR" data-ar="EN">EN</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-panel" id="hero-panel">
+
+        <!-- static poster: shown until the 3D scene has drawn its first frame -->
+        <div class="poster" aria-hidden="true">
+          <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid meet" focusable="false">
+            <defs>
+              <radialGradient id="pbg" cx="50%" cy="44%" r="58%">
+                <stop offset="0%" stop-color="#1c4a3c" stop-opacity=".8"/>
+                <stop offset="62%" stop-color="#12241f" stop-opacity=".4"/>
+                <stop offset="100%" stop-color="#0b1512" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="pglow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#35b98b" stop-opacity=".55"/>
+                <stop offset="100%" stop-color="#35b98b" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="pshell" x1="0.15" y1="0" x2="0.75" y2="1">
+                <stop offset="0%" stop-color="#3a4a4d"/>
+                <stop offset="42%" stop-color="#151d1f"/>
+                <stop offset="100%" stop-color="#070d0e"/>
+              </linearGradient>
+              <linearGradient id="pchrome" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f4fbf9"/>
+                <stop offset="50%" stop-color="#b9cbc6"/>
+                <stop offset="100%" stop-color="#6f8480"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="320" cy="240" rx="300" ry="240" fill="url(#pbg)"/>
+            <g transform="translate(320 250) scale(0.76) translate(-320 -250)">
+            <ellipse cx="320" cy="392" rx="110" ry="26" fill="url(#pglow)"/>
+            <!-- arms -->
+            <rect x="262" y="268" width="18" height="80" rx="9" fill="url(#pshell)" transform="rotate(6 271 268)"/>
+            <rect x="360" y="268" width="18" height="80" rx="9" fill="url(#pshell)" transform="rotate(-6 369 268)"/>
+            <circle cx="266" cy="264" r="12" fill="url(#pchrome)"/>
+            <circle cx="374" cy="264" r="12" fill="url(#pchrome)"/>
+            <circle cx="259" cy="350" r="9" fill="url(#pchrome)"/>
+            <circle cx="381" cy="350" r="9" fill="url(#pchrome)"/>
+            <!-- torso -->
+            <rect x="288" y="248" width="64" height="98" rx="30" fill="url(#pshell)"/>
+            <rect x="304" y="280" width="32" height="5" rx="2.5" fill="#35b98b" opacity=".85"/>
+            <!-- tapered base -->
+            <path d="M296 340h48l-16 44h-16z" fill="#1a2326"/>
+            <ellipse cx="320" cy="386" rx="18" ry="5" fill="none" stroke="#35b98b" stroke-width="2" opacity=".8"/>
+            <!-- head -->
+            <ellipse cx="320" cy="176" rx="62" ry="78" fill="url(#pshell)"/>
+            <path d="M290 128a62 78 0 0 1 26-22 62 78 0 0 0 0 156 62 78 0 0 1-26-22 40 78 0 0 0 0-112z" fill="#ffffff" opacity=".06"/>
+            <rect x="300" y="170" width="40" height="6" rx="3" fill="#35b98b"/>
+            <rect x="312" y="184" width="16" height="3.5" rx="1.75" fill="#35b98b" opacity=".5"/>
+            <!-- hover rings -->
+            <ellipse cx="320" cy="384" rx="62" ry="15" fill="none" stroke="#35b98b" stroke-width="2.4" opacity=".55"/>
+            <ellipse cx="320" cy="388" rx="96" ry="22" fill="none" stroke="#35b98b" stroke-width="1.2" opacity=".22"/>
+            </g>
+          </svg>
+        </div>
+
+        <canvas id="scene" class="scene" aria-hidden="true"></canvas>
+
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-en="PORTFOLIO · 2026" data-ar="بورتفوليو · 2026">بورتفوليو · 2026</span>
+          </p>
+          <h1>
+            <span data-en="Rabea Mahmoud" data-ar="ربيع محمود">ربيع محمود</span>
+          </h1>
+          <p class="role" aria-live="polite">
+            <span id="role-text" data-en="Front-end developer in progress" data-ar="مطوّر واجهات تحت التدريب">مطوّر واجهات تحت التدريب</span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="lede" data-en="I'm 20, from Tanta in Egypt. I'm teaching myself front-end development and data analysis, one lesson at a time, and I build small sites along the way so what I learn sticks." data-ar="عندي 20 سنة، من طنطا. بتعلم تطوير الواجهات وتحليل البيانات لوحدي، درس ورا درس، وببني مواقع صغيرة على الطريق تخلّي اللي بتعلمه يثبت.">
+            عندي 20 سنة، من طنطا. بتعلم تطوير الواجهات وتحليل البيانات لوحدي، درس ورا درس، وببني مواقع صغيرة على الطريق تخلّي اللي بتعلمه يثبت.
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects" data-en="See my work" data-ar="شوف شغلي">شوف شغلي</a>
+            <a class="btn btn-ghost" href="https://github.com/rabehabo321-hash" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-strip" aria-label="Quick facts">
+          <span class="chip" data-en="Tanta, EG" data-ar="طنطا، مصر">طنطا، مصر</span>
+          <span class="chip" data-en="Front-end" data-ar="فرونت إند">فرونت إند</span>
+          <span class="chip" data-en="Data analysis" data-ar="تحليل بيانات">تحليل بيانات</span>
+          <span class="chip" data-en="English B1 → B2" data-ar="إنجليزي B1 → B2">إنجليزي B1 → B2</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section" id="about">
+    <div class="wrap grid-2">
+      <div class="reveal">
+        <p class="kicker" data-en="01 — ABOUT" data-ar="٠١ — عني">٠١ — عني</p>
+        <h2 data-en="Learning by building." data-ar="بتعلم وأنا ببني.">بتعلم وأنا ببني.</h2>
+        <p class="body" data-en="I started with C++, moved to JavaScript, and now most of my day goes to three things: Elzero's JavaScript course, an Excel course on the way to SQL, and English practice. I also do paid Arabic and English review work, where I read machine translation and AI output and fix it until it sounds natural in both languages." data-ar="بدأت بـ C++، بعدين انتقلت لجافاسكريبت، ودلوقتي معظم يومي بيروح لتلات حاجات: كورس جافاسكريبت مع الزيرو، كورس إكسل في طريقه لـ SQL، وتدريب إنجليزي. وكمان بشتغل شغل مراجعة مدفوع عربي وإنجليزي، بقرأ ترجمة آلية ومخرجات ذكاء اصطناعي وأصلّحها لحد ما تبقى طبيعية في اللغتين.">
+          بدأت بـ C++، بعدين انتقلت لجافاسكريبت، ودلوقتي معظم يومي بيروح لتلات حاجات: كورس جافاسكريبت مع الزيرو، كورس إكسل في طريقه لـ SQL، وتدريب إنجليزي. وكمان بشتغل شغل مراجعة مدفوع عربي وإنجليزي، بقرأ ترجمة آلية ومخرجات ذكاء اصطناعي وأصلّحها لحد ما تبقى طبيعية في اللغتين.
+        </p>
+        <p class="body" data-en="I like building the thing more than reading about it. Every site here started as a question I wanted to answer about my own work: how do I keep track of what I study, how do I show someone else's work properly, how do I make a page feel alive without making it heavy." data-ar="بحب أبني الحاجة أكتر من إني أقرا عنها. كل موقع هنا بدأ من سؤال كنت عايز أجاوب عليه في شغلي: إزاي أتابع اللي بذاكره، إزاي أعرض شغل حد تاني صح، وإزاي أخلي الصفحة فيها حياة من غير ما تبقى تقيلة.">
+          بحب أبني الحاجة أكتر من إني أقرا عنها. كل موقع هنا بدأ من سؤال كنت عايز أجاوب عليه في شغلي: إزاي أتابع اللي بذاكره، إزاي أعرض شغل حد تاني صح، وإزاي أخلي الصفحة فيها حياة من غير ما تبقى تقيلة.
+        </p>
+      </div>
+      <dl class="facts reveal">
+        <div>
+          <dt data-en="Based in" data-ar="ساكن في">ساكن في</dt>
+          <dd data-en="Tanta, Egypt" data-ar="طنطا، مصر">طنطا، مصر</dd>
+        </div>
+        <div>
+          <dt data-en="Focus" data-ar="مركّز على">مركّز على</dt>
+          <dd data-en="Front-end development, then data" data-ar="تطوير الواجهات، وبعده البيانات">تطوير الواجهات، وبعده البيانات</dd>
+        </div>
+        <div>
+          <dt data-en="Studying now" data-ar="بذاكر دلوقتي">بذاكر دلوقتي</dt>
+          <dd data-en="JavaScript · Excel → SQL · English" data-ar="جافاسكريبت · إكسل ← SQL · إنجليزي">جافاسكريبت · إكسل ← SQL · إنجليزي</dd>
+        </div>
+        <div>
+          <dt data-en="Work" data-ar="الشغل">الشغل</dt>
+          <dd data-en="Arabic ⇄ English review work" data-ar="مراجعة عربي ⇄ إنجليزي">مراجعة عربي ⇄ إنجليزي</dd>
+        </div>
+        <div>
+          <dt data-en="Languages" data-ar="اللغات">اللغات</dt>
+          <dd data-en="Arabic (native) · English (B1, working up)" data-ar="عربي (أم) · إنجليزي (B1 وبيتحسن)">عربي (أم) · إنجليزي (B1 وبيتحسن)</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ================= LEARNING ================= -->
+  <section class="section" id="learning">
+    <div class="wrap">
+      <p class="kicker reveal" data-en="02 — WHAT I'M LEARNING" data-ar="٠٢ — بتعلم إيه">٠٢ — بتعلم إيه</p>
+      <h2 class="reveal" data-en="Three tracks, every day." data-ar="تلات مسارات، كل يوم.">تلات مسارات، كل يوم.</h2>
+      <div class="cards">
+
+        <article class="card reveal">
+          <p class="card-label mono" data-en="TRACK 01" data-ar="مسار ٠١">مسار ٠١</p>
+          <h3 data-en="Front-end" data-ar="تطوير الواجهات">تطوير الواجهات</h3>
+          <p data-en="HTML and CSS first, then JavaScript with Elzero's course. React and TypeScript is how the sites on this page are actually built, so I learn by reading code I can run." data-ar="HTML و CSS الأول، بعدين جافاسكريبت مع كورس الزيرو. رياكت وتايب سكريبت هي اللي المواقع اللي هنا مبنية بيها فعلاً، فبتعلم وأنا بقرا كود بيشتغل.">
+            HTML و CSS الأول، بعدين جافاسكريبت مع كورس الزيرو. رياكت وتايب سكريبت هي اللي المواقع اللي هنا مبنية بيها فعلاً، فبتعلم وأنا بقرا كود بيشتغل.
+          </p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>TypeScript</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <p class="card-label mono" data-en="TRACK 02" data-ar="مسار ٠٢">مسار ٠٢</p>
+          <h3 data-en="Data analysis" data-ar="تحليل البيانات">تحليل البيانات</h3>
+          <p data-en="Excel through a full course, one lesson at a time, and SQL after it. I like the part where a column of numbers turns into a decision someone can act on." data-ar="إكسل من خلال كورس كامل، درس ورا درس، وبعده SQL. بحب الجزء اللي عمود أرقام بيتحول فيه لقرار حد يقدر يتصرف على أساسه.">
+            إكسل من خلال كورس كامل، درس ورا درس، وبعده SQL. بحب الجزء اللي عمود أرقام بيتحول فيه لقرار حد يقدر يتصرف على أساسه.
+          </p>
+          <ul class="tags">
+            <li>Excel</li><li>SQL <span class="muted" data-en="(basics)" data-ar="(أساسيات)">(أساسيات)</span></li><li data-en="Dashboards" data-ar="داشبوردات">داشبوردات</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <p class="card-label mono" data-en="TRACK 03" data-ar="مسار ٠٣">مسار ٠٣</p>
+          <h3 data-en="English" data-ar="الإنجليزي">الإنجليزي</h3>
+          <p data-en="Five new sentences a day, spoken out loud, plus reading documentation in English instead of translating it. Goal is B2, then C1." data-ar="خمس جمل جديدة كل يوم، بتتنطق بصوت عالي، وقراءة التوثيق بالإنجليزي بدل ما أترجمه. الهدف B2 وبعده C1.">
+            خمس جمل جديدة كل يوم، بتتنطق بصوت عالي، وقراءة التوثيق بالإنجليزي بدل ما أترجمه. الهدف B2 وبعده C1.
+          </p>
+          <ul class="tags">
+            <li data-en="Daily sentences" data-ar="جمل يومية">جمل يومية</li><li data-en="Speaking" data-ar="محادثة">محادثة</li><li data-en="Reading docs" data-ar="قراءة توثيق">قراءة توثيق</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <div class="skills-panel reveal">
+        <div class="skills-col">
+          <p class="mono skills-title" data-en="TECHNICAL SKILLS" data-ar="مهارات تقنية">مهارات تقنية</p>
+          <ul class="skill-rows">
+            <li>
+              <span class="skill-name">HTML</span>
+              <span class="skill-state" data-en="used in every site here" data-ar="مستخدم في كل المواقع اللي هنا">مستخدم في كل المواقع اللي هنا</span>
+            </li>
+            <li>
+              <span class="skill-name">CSS</span>
+              <span class="skill-state" data-en="used in every site here" data-ar="مستخدم في كل المواقع اللي هنا">مستخدم في كل المواقع اللي هنا</span>
+            </li>
+            <li>
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-state" data-en="learning now, Elzero's course" data-ar="بتعلمه دلوقتي، كورس الزيرو">بتعلمه دلوقتي، كورس الزيرو</span>
+            </li>
+            <li>
+              <span class="skill-name">React</span>
+              <span class="skill-state" data-en="learning, through projects" data-ar="بتعلمه من خلال المشاريع">بتعلمه من خلال المشاريع</span>
+            </li>
+            <li>
+              <span class="skill-name">C++</span>
+              <span class="skill-state" data-en="the basics, from before" data-ar="الأساسيات، من زمان">الأساسيات، من زمان</span>
+            </li>
+          </ul>
+        </div>
+        <div class="skills-col">
+          <p class="mono skills-title" data-en="WORKING STYLE" data-ar="طريقة شغلي">طريقة شغلي</p>
+          <ul class="skill-chips">
+            <li data-en="Creativity" data-ar="إبداع">إبداع</li>
+            <li data-en="Communication" data-ar="تواصل">تواصل</li>
+            <li data-en="Problem solving" data-ar="حل مشاكل">حل مشاكل</li>
+            <li data-en="Teamwork" data-ar="شغل فريق">شغل فريق</li>
+          </ul>
+          <p class="skills-note" data-en="The old version of this page scored these four out of 100. I dropped the scores; the habits are the real part." data-ar="النسخة القديمة من الصفحة كانت بتحط نسب لهذه الأربعة. شلت النسب، لأن العادات هي الجزء الحقيقي.">
+            النسخة القديمة من الصفحة كانت بتحط نسب لهذه الأربعة. شلت النسب، لأن العادات هي الجزء الحقيقي.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <p class="kicker reveal" data-en="03 — PROJECTS" data-ar="٠٣ — أعمالي">٠٣ — أعمالي</p>
+      <h2 class="reveal" data-en="Things that are live right now." data-ar="حاجات شغالة دلوقتي.">حاجات شغالة دلوقتي.</h2>
+      <p class="section-note reveal" data-en="Every card links to a site you can open. Nothing here is a mockup." data-ar="كل كارت بيفتح موقع شغال. مفيش حاجة هنا مجرد شكل.">
+        كل كارت بيفتح موقع شغال. مفيش حاجة هنا مجرد شكل.
+      </p>
+
+      <div class="projects">
+
+        <a class="project reveal" href="https://rabehabo321-hash.github.io/progress/" target="_blank" rel="noopener">
+          <div class="project-head">
+            <span class="mono project-index">01</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <h3 data-en="Progress — my study system" data-ar="Progress — نظام مذاكرتي">Progress — نظام مذاكرتي</h3>
+          <p data-en="A study site I open every day: tracks for Excel, JavaScript, SQL and English, a points and streak system, gym sessions, and Quran and adhkar reminders. Arabic and English, light and dark." data-ar="موقع مذاكرة بفتحه كل يوم: مسارات لإكسل وجافاسكريبت وSQL والإنجليزي، نظام نقط وسلسلة أيام، جلسات جيم، وأذكار وقرآن. عربي وإنجليزي، فاتح وغامق.">
+            موقع مذاكرة بفتحه كل يوم: مسارات لإكسل وجافاسكريبت وSQL والإنجليزي، نظام نقط وسلسلة أيام، جلسات جيم، وأذكار وقرآن. عربي وإنجليزي، فاتح وغامق.
+          </p>
+          <ul class="tags">
+            <li>React</li><li>TypeScript</li><li>three.js</li><li>GitHub Pages</li>
+          </ul>
+          <span class="project-url mono">rabehabo321-hash.github.io/progress</span>
+        </a>
+
+        <a class="project reveal" href="https://rabehabo321-hash.github.io/ali-portfolio/" target="_blank" rel="noopener">
+          <div class="project-head">
+            <span class="mono project-index">02</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <h3 data-en="Ali El Maghawry — portfolio" data-ar="بورتفوليو علي المغاوري">بورتفوليو علي المغاوري</h3>
+          <p data-en="A portfolio for a digital marketing and data analytics specialist: an in-page PDF reader for his book, a project lightbox, a CV download, and contact links that all work." data-ar="بورتفوليو لمتخصص تسويق رقمي وتحليل بيانات: قارئ PDF جوّا الصفحة لكتابه، وعرض صور المشاريع، وتحميل السيرة الذاتية، ووسائل تواصل كلها شغالة.">
+            بورتفوليو لمتخصص تسويق رقمي وتحليل بيانات: قارئ PDF جوّا الصفحة لكتابه، وعرض صور المشاريع، وتحميل السيرة الذاتية، ووسائل تواصل كلها شغالة.
+          </p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li>
+          </ul>
+          <span class="project-url mono">rabehabo321-hash.github.io/ali-portfolio</span>
+        </a>
+
+        <a class="project reveal" href="https://rabehabo321-hash.github.io/portflio/" target="_blank" rel="noopener">
+          <div class="project-head">
+            <span class="mono project-index">03</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <h3 data-en="My first portfolio" data-ar="أول بورتفوليو ليا">أول بورتفوليو ليا</h3>
+          <p data-en="The first site I put online: dark theme, fixed navbar, a typed hero line. It is still where I try ideas before they go anywhere else." data-ar="أول موقع نزّلته: ثيم غامق، نافبار ثابت، وسطر في الأول بيتكتب حرف حرف. لسه بجرب فيه الأفكار قبل ما تنزل أي حتة تانية.">
+            أول موقع نزّلته: ثيم غامق، نافبار ثابت، وسطر في الأول بيتكتب حرف حرف. لسه بجرب فيه الأفكار قبل ما تنزل أي حتة تانية.
+          </p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <span class="project-url mono">rabehabo321-hash.github.io/portflio</span>
+        </a>
+
+        <!-- Add the next project here: copy one <a class="project"> block above and change the link, title, text and tags. -->
+        <div class="project project-empty reveal">
+          <div class="project-head">
+            <span class="mono project-index">04</span>
+            <span class="project-arrow" aria-hidden="true">+</span>
+          </div>
+          <h3 data-en="Next project" data-ar="المشروع الجاي">المشروع الجاي</h3>
+          <p data-en="This slot is empty on purpose. The next thing I ship goes here." data-ar="المكان ده فاضي بقصد. أول حاجة جديدة أخلصها بتنزل هنا.">
+            المكان ده فاضي بقصد. أول حاجة جديدة أخلصها بتنزل هنا.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>HTML</span><i>·</i><span>CSS</span><i>·</i><span>JavaScript</span><i>·</i><span>React</span><i>·</i><span>TypeScript</span><i>·</i><span>Excel</span><i>·</i><span>SQL</span><i>·</i><span>English</span><i>·</i><span>three.js</span><i>·</i>
+      <span>HTML</span><i>·</i><span>CSS</span><i>·</i><span>JavaScript</span><i>·</i><span>React</span><i>·</i><span>TypeScript</span><i>·</i><span>Excel</span><i>·</i><span>SQL</span><i>·</i><span>English</span><i>·</i><span>three.js</span><i>·</i>
+    </div>
+  </div>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <p class="kicker kicker-light" data-en="04 — CONTACT" data-ar="٠٤ — تواصل">٠٤ — تواصل</p>
+          <h2 data-en="Say hello." data-ar="كلّمني.">كلّمني.</h2>
+          <p data-en="If you have work, a question about a site here, or you want to practise English together, any of these reaches me." data-ar="لو عندك شغل، أو سؤال عن أي موقع هنا، أو عايز نتدرب على الإنجليزي سوا، أي حاجة من دول بتوصلني.">
+            لو عندك شغل، أو سؤال عن أي موقع هنا، أو عايز نتدرب على الإنجليزي سوا، أي حاجة من دول بتوصلني.
+          </p>
+        </div>
+        <ul class="contact-list">
+          <li>
+            <a href="https://github.com/rabehabo321-hash" target="_blank" rel="noopener">
+              <span class="mono contact-label">GitHub</span>
+              <span class="contact-value">rabehabo321-hash</span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:rabehabo321@gmail.com">
+              <span class="mono contact-label" data-en="Email" data-ar="إيميل">إيميل</span>
+              <span class="contact-value">rabehabo321@gmail.com</span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/201002912381" target="_blank" rel="noopener">
+              <span class="mono contact-label">WhatsApp</span>
+              <span class="contact-value" dir="ltr">+20 100 291 2381</span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="mark small" aria-hidden="true">RM</span>
+    <span class="mono" data-en="RABEA MAHMOUD · TANTA, EGYPT · 2026" data-ar="ربيع محمود · طنطا، مصر · ٢٠٢٦">ربيع محمود · طنطا، مصر · ٢٠٢٦</span>
+    <span class="mono footer-note" data-en="3D scene built with three.js" data-ar="المشهد ثلاثي الأبعاد مبني بـ three.js">المشهد ثلاثي الأبعاد مبني بـ three.js</span>
+  </div>
+</footer>
+
+<script src="./main.js" defer></script>
+</body>
+</html>
